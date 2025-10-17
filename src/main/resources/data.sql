@@ -1,0 +1,2 @@
+INSERT IGNORE INTO tb_cliente (nome_cliente, cpf, data_nascimento, email, telefone, endereco)
+VALUES ('João da Silva', '12345678901', '1990-01-15', 'joao.silva@email.com', '11948321209', 'Rua das Flores');
